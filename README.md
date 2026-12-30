@@ -101,6 +101,7 @@ The frontend can be deployed using platforms such as:
 - Portfolio: [angadhdhole.online](https://angadhdhole.online)
 
 📸 Photos & Screenshots
+![alt text](image.png)
 ![alt text](image-2.png)
 ![alt text](image-1.png)
 ![alt text](image-2.png)
