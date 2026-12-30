@@ -1,0 +1,64 @@
+.cached-img-wrapper {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    background-color: #e9eff6;
+}
+
+.cached-img-skeleton {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        110deg,
+        #e5ecf4 20%,
+        #f4f8fc 40%,
+        #e5ecf4 60%
+    );
+    background-size: 200% 100%;
+    animation: cachedImgShimmer 1.35s ease-in-out infinite;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1;
+}
+
+.cached-img-skeleton-icon {
+    font-size: 28px;
+    color: #b4c2d3;
+}
+
+.cached-img-el {
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    transition: opacity 0.32s ease, transform 0.45s ease;
+}
+
+.cached-img-el.is-loaded {
+    opacity: 1;
+}
+
+.cached-img-fallback {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    opacity: 1;
+}
+
+@keyframes cachedImgShimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .cached-img-skeleton {
+        animation: none;
+        background: #e5ecf4;
+    }
+}

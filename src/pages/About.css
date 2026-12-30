@@ -1,0 +1,149 @@
+
+.about-container {
+  width: 100%;
+  padding: 70px 0;
+  background: #f5f7f8;
+}
+
+/* Heading */
+.about-heading {
+  text-align: center;
+  margin-bottom: 55px;
+}
+
+.about-heading h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: #0d1b2a;
+}
+
+.about-heading p {
+  color: #777;
+  font-size: 16px;
+}
+
+/* Image */
+.about-image {
+  width: 100%;
+  height: 380px;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.12);
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Content */
+.about-content h3 {
+  font-size: 28px;
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 20px;
+}
+
+.about-content p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+/* Features */
+.about-features {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 25px 0;
+  color: #0d1b2a;
+  font-weight: 600;
+}
+
+/* Button */
+.about-btn {
+  display: inline-block;
+  background: #0d1b2a;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.about-btn:hover {
+  background: #0d6efd;
+  color: white;
+}
+
+/* Services */
+.about-services {
+  margin-top: 80px;
+  text-align: center;
+}
+
+.about-services h3 {
+  font-size: 30px;
+  font-weight: 700;
+  color: #0d1b2a;
+  margin-bottom: 35px;
+}
+
+.about-service-card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 10px;
+  height: 100%;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.07);
+  transition: 0.3s;
+}
+
+.about-service-card:hover {
+  transform: translateY(-5px);
+}
+
+.about-service-card h4 {
+  color: #0d1b2a;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.about-service-card p {
+  color: #777;
+  margin-bottom: 0;
+}
+
+/* Tablet */
+@media (max-width: 991px) {
+  .about-image {
+    height: 320px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .about-container {
+    padding: 45px 15px;
+  }
+
+  .about-heading h2 {
+    font-size: 28px;
+  }
+
+  .about-image {
+    height: 250px;
+  }
+
+  .about-content h3 {
+    font-size: 23px;
+  }
+
+  .about-services {
+    margin-top: 50px;
+  }
+
+  .about-features {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,64 @@
+.bfab-skeleton {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(110deg, #e5ecf4 20%, #f4f8fc 40%, #e5ecf4 60%);
+  background-size: 200% 100%;
+  animation: bfabUiShimmer 1.35s ease-in-out infinite;
+}
+
+.bfab-skeleton-rect {
+  border-radius: 6px;
+}
+
+.bfab-skeleton-text {
+  height: 14px;
+  border-radius: 6px;
+}
+
+.bfab-skeleton-pill {
+  border-radius: 9999px;
+}
+
+.bfab-skeleton-circle {
+  border-radius: 50%;
+}
+
+/* Reusable Table Skeleton */
+.bfab-table-skeleton {
+  background-color: #ffffff;
+  border: 1px solid #dce3ec;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.bfab-table-skeleton-row {
+  display: grid;
+  gap: 12px;
+  padding: 14px 16px;
+  border-bottom: 1px solid #eef2f6;
+}
+
+.bfab-table-skeleton-row:last-child {
+  border-bottom: 0;
+}
+
+.bfab-table-skeleton-head {
+  background-color: #f8fafc;
+}
+
+@keyframes bfabUiShimmer {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bfab-skeleton {
+    animation: none;
+    background: #e5ecf4;
+  }
+}
